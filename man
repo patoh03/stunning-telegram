@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- Man Power — Official Business Website (single-file)
+     Save as index.html and open in a browser to preview.
+     Theme: Blue. Contact: Telegram (t.me/mwanzia03)
+     Note: This template links 'Buy on Telegram' buttons directly to your Telegram. Replace product images and descriptions as needed.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Man Power — personal enhancement products. Buy safely via Telegram." />
+  <title>Man Power — Official Store</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b63ff'/%3E%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="Man Power — Official Store" />
+  <meta property="og:description" content="Buy male enhancement products and accessories. Contact via Telegram." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+
+  <style>
+    :root{--bg:#f3f6ff;--card:#ffffff;--accent:#0b63ff;--muted:#5b6b82;--radius:12px}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#0b1630}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{background:linear-gradient(90deg,rgba(11,99,255,0.06),rgba(11,99,255,0.02));position:sticky;top:0;z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700}
+    .nav-links{display:flex;gap:16px;align-items:center}
+    a{color:inherit;text-decoration:none}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;padding:56px 0}
+    .hero h1{font-size:clamp(28px,4vw,42px);margin:0}
+    .hero p{color:var(--muted);margin-top:10px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 10px 30px rgba(11,22,60,0.06)}
+    .product-img{width:100%;height:160px;border-radius:10px;background:linear-gradient(180deg,rgba(11,99,255,0.08),rgba(11,99,255,0.02));display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    footer{padding:30px 0;color:var(--muted)}
+
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.nav-links{display:none}}
+
+    /* Age gate */
+    #ageGate{position:fixed;inset:0;background:rgba(3,6,23,0.6);display:flex;align-items:center;justify-content:center;z-index:999}
+    #ageGate .box{background:#fff;padding:22px;border-radius:10px;max-width:420px;text-align:center}
+    #ageGate button{margin:10px;padding:10px 14px;border-radius:8px;border:0}
+    #ageGate .yes{background:var(--accent);color:#fff}
+    #ageGate .no{background:#f1f5f9}
+
+    .small{font-size:14px;color:var(--muted)}
+
+    /* accessibility focus */
+    a:focus,.btn:focus,button:focus,input:focus{outline:3px solid rgba(11,99,255,0.18);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <div id="ageGate" role="dialog" aria-modal="true">
+    <div class="box">
+      <h2>Age verification</h2>
+      <p class="small">Man Power sells adult-targeted products. You must be 18+ to enter.</p>
+      <div>
+        <button class="yes" id="ageYes">I am 18+</button>
+        <button class="no" id="ageNo">I am under 18</button>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="logo">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <rect width="24" height="24" rx="6" fill="#0b63ff" />
+            <text x="50%" y="55%" text-anchor="middle" font-size="10" fill="#fff" font-family="Arial" dy=".35em">MP</text>
+          </svg>
+          <span>Man Power</span>
+        </div>
+        <div class="nav-links" role="navigation">
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="btn">Contact on Telegram</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="home">
+      <div>
+        <h1>Man Power — Premium Male Enhancement Products</h1>
+        <p class="small">Discreet packaging • Quality-tested suppliers • Buy directly via Telegram</p>
+
+        <p style="margin-top:18px">
+          <a class="btn" href="#products">Shop products</a>
+          <a style="margin-left:12px;color:var(--muted)" href="#contact">Contact via Telegram →</a>
+        </p>
+      </div>
+      <aside style="background:linear-gradient(180deg,#fff,#f7fbff);border-radius:12px;padding:18px;box-shadow:0 18px 40px rgba(11,22,60,0.06)">
+        <h3 style="margin-top:0">Quick info</h3>
+        <ul style="padding-left:18px;color:var(--muted);margin:0">
+          <li>Brand: Man Power</li>
+          <li>Ordering: Via Telegram — <a href="https://t.me/mwanzia03" target="_blank" rel="noopener">@mwanzia03</a></li>
+          <li>Privacy: Discreet packaging</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="container" id="products" style="padding-top:18px">
+      <h2>Products</h2>
+      <p class="small">Click any product to order. All purchases handled through Telegram chat for payment and delivery coordination.</p>
+
+      <div class="grid" style="margin-top:12px">
+        <!-- Product 1 -->
+        <article class="card">
+          <div class="product-img">Image placeholder<br><small class="small">Enlargement Gel — 50ml</small></div>
+          <h3>Enlargement Gel — Classic</h3>
+          <p class="small">A topical gel for enhancement. For adult use only. Results vary. Do not use on broken skin. Consult a physician if you have concerns.</p>
+          <p style="margin-top:12px"><a class="btn" href="https://t.me/mwanzia03?text=I%20want%20to%20order%20Enlargement%20Gel%20-%20Classic" target="_blank" rel="noopener">Buy on Telegram</a></p>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="card">
+          <div class="product-img">Image placeholder<br><small class="small">Enlargement Patch — pack</small></div>
+          <h3>Enlargement Patch</h3>
+          <p class="small">Transdermal patch for targeted application. Keep out of reach of children. Follow package instructions.</p>
+          <p style="margin-top:12px"><a class="btn" href="https://t.me/mwanzia03?text=I%20want%20to%20order%20Enlargement%20Patch" target="_blank" rel="noopener">Buy on Telegram</a></p>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="card">
+          <div class="product-img">Image placeholder<br><small class="small">Delay Spray — 30ml</small></div>
+          <h3>Delay Spray</h3>
+          <p class="small">Topical spray designed for temporary use. Avoid excessive use. Not suitable for everyone. See packaging for ingredients.</p>
+          <p style="margin-top:12px"><a class="btn" href="https://t.me/mwanzia03?text=I%20want%20to%20order%20Delay%20Spray" target="_blank" rel="noopener">Buy on Telegram</a></p>
+        </article>
+
+        <!-- Product 4 (example accessory) -->
+        <article class="card">
+          <div class="product-img">Image placeholder<br><small class="small">Discreet Carry Case</small></div>
+          <h3>Discreet Carry Case</h3>
+          <p class="small">Compact pouch for discreet storage and travel.</p>
+          <p style="margin-top:12px"><a class="btn" href="https://t.me/mwanzia03?text=I%20want%20to%20order%20Discreet%20Carry%20Case" target="_blank" rel="noopener">Buy on Telegram</a></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="container" id="about" style="padding-top:28px">
+      <h2>About Man Power</h2>
+      <p class="small">Man Power sources products with discretion and customer privacy in mind. We do not make medical claims — products are for adult enhancement and cosmetic purposes. If you have health conditions or are taking medication, consult a healthcare professional before use.</p>
+    </section>
+
+    <section class="container" id="contact" style="padding-top:28px;padding-bottom:28px">
+      <h2>Contact & Orders</h2>
+      <p class="small">All orders, pricing, and delivery arrangements are managed through our Telegram. Click below to start a chat:</p>
+      <p style="margin-top:12px"><a class="btn" href="https://t.me/mwanzia03" target="_blank" rel="noopener">Message @mwanzia03 on Telegram</a></p>
+
+      <p class="small" style="margin-top:12px">Prefer a quick message? Click to open a pre-filled order message in Telegram:</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <a class="btn" href="https://t.me/mwanzia03?text=Hello%2C%20I%20want%20to%20order%20Enlargement%20Gel%20-%20Classic" target="_blank" rel="noopener">Order Gel</a>
+        <a class="btn" href="https://t.me/mwanzia03?text=Hello%2C%20I%20want%20to%20order%20Enlargement%20Patch" target="_blank" rel="noopener">Order Patch</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Man Power</strong>
+        <div class="small">© <span id="year"></span> All rights reserved.</div>
+      </div>
+      <div class="small">Discreet packaging • Telegram orders: <a href="https://t.me/mwanzia03" target="_blank" rel="noopener">@mwanzia03</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Age gate handling
+    const ageGate = document.getElementById('ageGate');
+    document.getElementById('ageYes').addEventListener('click', ()=>{ageGate.style.display='none';});
+    document.getElementById('ageNo').addEventListener('click', ()=>{window.location.href='about:blank'});
+
+    // dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple accessible keyboard focus trap for age gate
+    document.addEventListener('keydown', (e)=>{
+      if(ageGate.style.display !== 'none' && e.key === 'Tab'){
+        e.preventDefault();
+        document.getElementById('ageYes').focus();
+      }
+    });
+  </script>
+
+  <!--
+    NEXT STEPS:
+    1) Replace product image placeholders with real product photos (optimized WebP). Add alt text.
+    2) Update product descriptions, pricing, and stock information.
+    3) If you plan to accept online payments, integrate a secure payment provider — or continue using Telegram for order coordination.
+    4) Host: upload index.html to Netlify, Vercel (static), or GitHub Pages. Point your domain and enable HTTPS.
+    5) Add privacy policy and terms if collecting customer personal data.
+    6) Consider using encrypted messaging and avoid sharing sensitive payment data in chats.
+  -->
+</body>
+</html>
